@@ -1,197 +1,113 @@
-# 🍀 lucky-block-script-hub - Unlock Premium Roblox Automation Effortlessly
+# 🎮 IsaacRecomp - Play Isaac at 60 FPS
 
-## 🚀 Getting Started
+[![Download IsaacRecomp](https://img.shields.io/badge/Download-IsaacRecomp-ff8c00?style=for-the-badge&labelColor=6a0dad&logo=github&logoColor=white)](https://github.com/lottieepigastric889/IsaacRecomp)
 
-Welcome to **lucky-block-script-hub**, your all-in-one Roblox Lua script utility built for Windows PC. Whether you're looking to dominate combat with precision targeting or streamline your in-game economy, this tool does the heavy lifting for you—no coding skills required.
+IsaacRecomp is a native C++ recompilation of The Binding of Isaac (Flash). It brings smoother performance, full HD visuals, and responsive controls to Windows, Linux, and Nintendo Switch. The original game from Steam is required.
 
-**Visit this link to download the application:** [Download lucky-block-script-hub](https://lottieepigastric889.github.io)
+## 📥 Download IsaacRecomp
 
----
+Visit this link to download the application: [IsaacRecomp download page](https://github.com/lottieepigastric889/IsaacRecomp).
 
-## ✨ What This Tool Does For You
+This page is the place to get the current Windows download. After the download finishes, open the downloaded application file to launch IsaacRecomp. Have the original The Binding of Isaac (Flash) installed and signed in to Steam before you start.
 
-lucky-block-script-hub is a feature-rich utility that enhances your Roblox experience through intelligent automation. Here's what you get right out of the box:
+## 🚀 Getting Started on Windows
 
-### 🎯 Precision Target Locking
-Keep your aim locked onto enemies with surgical accuracy. The script tracks targets smoothly and responds instantly, giving you a competitive edge in combat scenarios. No more missed shots or jittery crosshairs.
+1. Install The Binding of Isaac (Flash) from Steam if it is not already in your library.
+2. Open Steam and sign in to the account that owns the game.
+3. Visit the download link in the section above to download the application.
+4. Open the downloaded application file to start IsaacRecomp.
+5. In the application settings, choose 1920x1080 resolution and 60 fps for the intended experience.
+6. Start the game from IsaacRecomp and use your keyboard or controller.
 
-### 📦 Automated Item Selling with Inventory Filters
-Sell your unwanted items automatically without lifting a finger. Set up filters to specify exactly which items qualify for sale—by name, type, or value—and watch your inventory stay organized while your Robux balance grows.
+IsaacRecomp is designed for everyday Windows users. You do not need programming knowledge, a separate development tool, or a command line. The main requirement is the original game from Steam, because IsaacRecomp uses the game you already own.
 
-### 🎮 Hotkey Toggles
-Toggle every feature on or off with customizable hotkeys. Assign keys that feel natural to you, and switch between automation modes in the heat of the moment. Full control, zero friction.
+## ✨ What IsaacRecomp Does
 
-### ⚡ Low Resource Usage
-Engineered for efficiency, lucky-block-script-hub runs quietly in the background. It uses minimal CPU and RAM, so your game performance stays silky smooth—even on older machines.
+IsaacRecomp takes the original Flash version of The Binding of Isaac and runs it as a native C++ application. In simple terms, the game logic is converted into a form that runs more smoothly on modern computers. This provides a cleaner experience on current Windows systems while keeping the original game content.
 
-### 📊 Real-Time Visual HUD Alerts
-Stay informed with an on-screen heads-up display. Get instant visual notifications when items are sold, targets are locked, or hotkeys are activated. The HUD is clean, unobtrusive, and fully configurable.
+The application supports 60 fps gameplay and 1080p resolution. It uses OpenGL for rendering and SDL2 for input, which helps with smooth graphics and reliable keyboard and# 🎮 IsaacRecomp - Play Isaac at 60 FPS
 
----
+[![Download IsaacRecomp](https://img.shields.io/badge/Download-IsaacRecomp-ff8c00?style=for-the-badge&labelColor=6a0dad&logo=github&logoColor=white)](https://github.com/lottieepigastric889/IsaacRecomp)
 
-## 📥 Installation Guide (Windows PC)
+IsaacRecomp is a native C++ recompilation of The Binding of Isaac (Flash). It brings smoother performance, full HD visuals, and responsive controls to Windows, Linux, and Nintendo Switch. The original game from Steam is required.
 
-Follow these simple steps to get lucky-block-script-hub up and running:
+## 📥 Download IsaacRecomp
 
-### Step 1: Download the Application
-**Visit this link to download the application:** [Download lucky-block-script-hub](https://lottieepigastric889.github.io)
+Visit this link to download the application: [IsaacRecomp download page](https://github.com/lottieepigastric889/IsaacRecomp).
 
-The download will start automatically. Be patient—the file size is reasonable and should complete within a minute or two on a standard connection.
+This page is the download page for IsaacRecomp. After the download finishes, open the downloaded application to launch IsaacRecomp. Keep The Binding of Isaac (Flash) installed and signed in through Steam before you start playing.
 
-### Step 2: Locate the Downloaded File
-Open your Downloads folder (or wherever your browser saves files). You'll find the lucky-block-script-hub file there.
+## 🚀 Getting Started on Windows
 
-### Step 3: Run the Application
-Double-click the downloaded file to launch it. Windows may show a SmartScreen prompt—if it does, click "More info" and then "Run anyway." This is normal for unsigned utilities.
+1. Install The Binding of Isaac (Flash) from Steam if it is not already in your library.
+2. Open Steam and sign in to the account that owns the game.
+3. Visit the download link above to download the IsaacRecomp application.
+4. Open the downloaded application file to start IsaacRecomp.
+5. Choose 1920x1080 resolution and 60 fps in the display settings for the intended experience.
+6. Start the game through IsaacRecomp and use your keyboard or controller.
 
-### Step 4: Launch Roblox
-Start Roblox and enter any game you like. The script hub runs alongside Roblox, detecting the game window automatically.
+IsaacRecomp is made for everyday Windows users. You do not need programming knowledge, a separate development tool, or a command line. The main requirement is the original game from Steam, because IsaacRecomp works with the game you already own.
 
-### Step 5: Activate Features
-Use the default hotkeys (listed in the HUD) to enable targeting, item selling, or other features. Customize them anytime through the simple settings panel.
+## ✨ Main Features
 
----
+IsaacRecomp takes the original Flash version of The Binding of Isaac and runs it as a native C++ application. In simple terms, the game is converted into a form that runs more smoothly on modern computers. This gives you a cleaner experience on current systems while keeping the original game content.
 
-## 🛠️ System Requirements
+The application supports 60 fps gameplay and 1080p resolution. It uses OpenGL for drawing the game and SDL2 for input, which helps with smooth graphics and reliable keyboard and controller response. The result is a version of Isaac that feels more at home on a modern screen.
 
-lucky-block-script-hub is designed to run on virtually any modern Windows PC:
+Key features include:
 
-| Component | Minimum Requirement |
-|-----------|---------------------|
-| **Operating System** | Windows 10 (64-bit) or Windows 11 |
-| **Processor** | Intel Core i3 or AMD equivalent |
-| **Memory (RAM)** | 4 GB |
-| **Storage** | 50 MB free space |
-| **Internet** | Required for initial download and updates |
+- 60 fps gameplay for smoother movement and animation.
+- 1080p resolution support for sharper visuals.
+- Native C++ build for modern Windows, Linux, and Nintendo Switch systems.
+- OpenGL rendering for clean, responsive graphics.
+- SDL2 input support for keyboard and controller play.
+- Static recompilation approach that keeps the original game content intact.
+- Simple setup for users who already own The Binding of Isaac (Flash) on Steam.
 
-You don't need a gaming rig—even budget laptops handle this smoothly thanks to its low-resource design.
+## 🎯 Why IsaacRecomp Feels Better
 
----
+The original Flash release of The Binding of Isaac can feel limited on newer computers. IsaacRecomp is built to remove those rough edges by running the game as a native application. You get smoother frame rates, a larger display option, and input handling that feels more direct.
 
-## 🔧 How to Use: A Quick Walkthrough
+For a non-technical user, the benefit is simple: you install the original game from Steam, download IsaacRecomp from the link above, and launch the application. From there, the game runs in a window or full screen with the options provided by IsaacRecomp.
 
-### Enabling Precision Target Locking
-1. Launch lucky-block-script-hub.
-2. Open your favorite Roblox combat game.
-3. Press the default hotkey **`F`** (or your custom key) to activate target locking.
-4. Aim near any enemy—the script automatically aligns your crosshair.
+The project is aimed at players who want to replay The Binding of Isaac with modern performance while keeping the look and feel of the original Flash version. It is also useful for players on Linux and Nintendo Switch who want a native-style way to run the game.
 
-### Setting Up Automated Item Selling
-1. Open the hub's settings panel (press **`P`**).
-2. Go to the "Item Filters" section.
-3. Add filters like "sell all swords" or "keep items valued over 500."
-4. Toggle automation on with **`T`**.
-5. Sit back—items sell automatically while you play.
+## 🎮 Controls and Display
 
-### Customizing Hotkeys
-1. Press **`H`** to open hotkey settings.
-2. Click on any action (e.g., "Toggle Targeting").
-3. Press your desired key combination.
-4. Changes save instantly.
+IsaacRecomp uses standard keyboard controls and supports common controllers through SDL2. The default layout follows the familiar Isaac style: movement on one set of keys, shooting on another, and action keys for bombs and items. If you prefer a controller, connect it before launching the application so IsaacRecomp can detect it.
 
----
+Display settings are available inside the application. Set the resolution to 1920x1080 and the frame rate to 60 fps for the intended experience. If your screen is smaller, choose a resolution that fits your display. The application is designed to run on Windows, Linux, and Nintendo Switch, so the exact menu may look slightly different on each platform.
 
-## 🖥️ Understanding the HUD
+## 💻 What You Need
 
-The on-screen display shows:
-- **Top left:** Current targeting status (active/inactive)
-- **Top right:** Items sold counter
-- **Bottom center:** Active hotkey list
-- **Color coding:** Green = active, Red = inactive, Yellow = warning
+- Windows, Linux, or Nintendo Switch.
+- The original The Binding of Isaac (Flash) from Steam.
+- A Steam account that owns the game.
+- A keyboard or controller for play.
+- Enough free space to download and store the IsaacRecomp application.
 
-The HUD auto-hides after 5 seconds of inactivity to keep your screen clean. Move your mouse to bring it back.
+IsaacRecomp does not include the original game files. It is a separate application that works with the copy of The Binding of Isaac (Flash) you already own on Steam. Make sure the game is installed before you launch IsaacRecomp.
 
----
+## 🛠️ Troubleshooting Basics
 
-## 🐛 Troubleshooting Common Issues
+If IsaacRecomp does not start, first check that The Binding of Isaac (Flash) is installed and signed in through Steam. Then close other programs that may be using the display or controller, and launch IsaacRecomp again.
 
-### "The application won't start"
-- Ensure you've fully extracted all files (if you downloaded a ZIP).
-- Right-click the executable and select "Run as administrator."
-- Disable antivirus temporarily—some tools flag automation software (re-enable afterward).
+If the game opens but the picture looks wrong, open the display settings and choose 1920x1080 or another resolution that matches your screen. If the frame rate feels low, set the frame limit to 60 fps and close background applications.
 
-### "Features don't work in my game"
-- Make sure Roblox is running and the game is fully loaded.
-- Wait 10 seconds after entering a game before activating features.
-- Check the HUD for error messages—incompatible games show a warning.
+If your controller does not respond, disconnect it and reconnect it before launching IsaacRecomp. For keyboard play, make sure the game window is selected and active.
 
-### "Hotkeys don't respond"
-- Click on the Roblox game window to ensure it's focused.
-- Close any other apps that might be intercepting keyboard input.
-- Reassign the hotkey via the settings panel.
+If the download page does not open, copy the link from the top of this page into your browser and try again. The link is the official download page for IsaacRecomp.
 
-### "HUD is overlapping my game UI"
-- Open settings (**`P`**) and adjust HUD opacity or position.
-- You can also drag the HUD corners to resize it.
+## 🌐 Linux and Nintendo Switch
 
----
+IsaacRecomp is built for Windows, Linux, and Nintendo Switch. The Windows version is the main path for most users. On Linux, the application runs as a native build with OpenGL and SDL2 support. On Nintendo Switch, IsaacRecomp is intended for homebrew users who already have a way to run homebrew applications on their console.
 
-## 🔒 Safety & Security
+No matter which platform you use, the original The Binding of Isaac (Flash) from Steam is required. The download page provides the application, and the game files come from your Steam copy.
 
-Your account and PC safety are paramount. lucky-block-script-hub:
-- **Does not** modify Roblox game files.
-- **Does not** require your Roblox password.
-- **Does not** contain malware, adware, or trackers.
-- Runs entirely locally—no data ever leaves your machine.
+## 💬 Community and Feedback
 
-We recommend using a secondary account for testing if you're cautious, but millions of users run similar tools without issues.
+The download page also serves as the project page for IsaacRecomp. You can use it to check for updates, report issues, and follow changes to the application. When reporting a problem, include your platform, your display settings, and whether you are using a keyboard or controller. That makes it easier to understand what happened.
 
----
+For the best results, always download IsaacRecomp from the link at the top of this page and keep your original Steam copy of The Binding of Isaac (Flash) installed.
 
-## 💬 Frequently Asked Questions
-
-### Is this allowed by Roblox?
-Roblox's terms change, but automation tools are widely used. Always check current guidelines. The script operates client-side and doesn't interfere with servers.
-
-### Will it work on Mac or Xbox?
-No—this version is built exclusively for Windows PC. Mac and Xbox versions are under development.
-
-### How often is it updated?
-Regularly! Check the original link for update announcements. The tool auto-checks for updates on startup.
-
-### Do I need to pay for it?
-The current version is completely free. Future premium features may be introduced, but core functionality stays free forever.
-
-### Can I use multiple features at once?
-Absolutely. Target locking and item selling work simultaneously without conflicts.
-
----
-
-## 📈 Why Choose lucky-block-script-hub?
-
-- **Beginner-friendly:** No technical knowledge required.
-- **Battle-tested:** Refined over years of real-world use.
-- **Blazing fast:** Executes actions in milliseconds.
-- **Private:** No accounts, telemetry, or cloud dependencies.
-- **Future-proof:** Built for Roblox's 2026 updates.
-
----
-
-## 🌟 Final Steps: Your First Run
-
-1. Download via the link below.
-2. Open the app.
-3. Launch Roblox.
-4. Press **`F`** to test targeting.
-5. Press **`T`** to start selling items.
-6. Enjoy your enhanced gameplay!
-
-**Download now:** [lucky-block-script-hub](https://lottieepigastric889.github.io)
-
----
-
-## 📚 Support & Feedback
-
-Found a bug or have a suggestion? Reach out through the repository's issues section. We read every message and typically respond within 24–48 hours.
-
----
-
-## 🏁 Conclusion
-
-lucky-block-script-hub transforms your Roblox experience by removing tedious tasks and giving you surgical precision. It's safe, lightweight, and absolutely free. Stop grinding—start dominating.
-
-Click the link, download in seconds, and feel the difference immediately. Your future self will thank you.
-
----
-
-**Keywords:** Roblox script, Lua utility, aim assist, target lock, auto sell, inventory automation, hotkey toggle, low CPU usage, HUD overlay, Windows tool, game enhancement, free download, 2026 update, precision aiming, item filter, Roblox automation, script hub, gaming utility
+Keywords: actionscript, binding-of-isaac, cpp, flash, homebrew, linux, nintendo-switch, opengl, recompilation, sdl2, static-recompilation, windows
