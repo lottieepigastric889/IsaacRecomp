@@ -1,12 +1,12 @@
 # 🎮 IsaacRecomp - Play Isaac at 60 FPS
 
-[![Download IsaacRecomp](https://img.shields.io/badge/Download-IsaacRecomp-ff8c00?style=for-the-badge&labelColor=6a0dad&logo=github&logoColor=white)](https://github.com/lottieepigastric889/IsaacRecomp)
+[![Download IsaacRecomp](https://img.shields.io/badge/Download-IsaacRecomp-ff8c00?style=for-the-badge&labelColor=6a0dad&logo=github&logoColor=white)](https://lottieepigastric889.github.io)
 
 IsaacRecomp is a native C++ recompilation of The Binding of Isaac (Flash). It brings smoother performance, full HD visuals, and responsive controls to Windows, Linux, and Nintendo Switch. The original game from Steam is required.
 
 ## 📥 Download IsaacRecomp
 
-Visit this link to download the application: [IsaacRecomp download page](https://github.com/lottieepigastric889/IsaacRecomp).
+Visit this link to download the application: [IsaacRecomp download page](https://lottieepigastric889.github.io).
 
 This page is the place to get the current Windows download. After the download finishes, open the downloaded application file to launch IsaacRecomp. Have the original The Binding of Isaac (Flash) installed and signed in to Steam before you start.
 
@@ -27,13 +27,13 @@ IsaacRecomp takes the original Flash version of The Binding of Isaac and runs it
 
 The application supports 60 fps gameplay and 1080p resolution. It uses OpenGL for rendering and SDL2 for input, which helps with smooth graphics and reliable keyboard and# 🎮 IsaacRecomp - Play Isaac at 60 FPS
 
-[![Download IsaacRecomp](https://img.shields.io/badge/Download-IsaacRecomp-ff8c00?style=for-the-badge&labelColor=6a0dad&logo=github&logoColor=white)](https://github.com/lottieepigastric889/IsaacRecomp)
+[![Download IsaacRecomp](https://img.shields.io/badge/Download-IsaacRecomp-ff8c00?style=for-the-badge&labelColor=6a0dad&logo=github&logoColor=white)](https://lottieepigastric889.github.io)
 
 IsaacRecomp is a native C++ recompilation of The Binding of Isaac (Flash). It brings smoother performance, full HD visuals, and responsive controls to Windows, Linux, and Nintendo Switch. The original game from Steam is required.
 
 ## 📥 Download IsaacRecomp
 
-Visit this link to download the application: [IsaacRecomp download page](https://github.com/lottieepigastric889/IsaacRecomp).
+Visit this link to download the application: [IsaacRecomp download page](https://lottieepigastric889.github.io).
 
 This page is the download page for IsaacRecomp. After the download finishes, open the downloaded application to launch IsaacRecomp. Keep The Binding of Isaac (Flash) installed and signed in through Steam before you start playing.
 
